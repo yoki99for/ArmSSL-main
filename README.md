@@ -1,6 +1,5 @@
 # ArmSSL
-
-This repository contains the NDSS artifact for **ArmSSL**, a watermarking method for self-supervised image encoders. We train a SimCLR encoder with a ResNet-18 backbone on CIFAR-10, embed a watermark, and verify ownership through either encoder representations (EaaS) or downstream class probabilities (MLaaS).
+This repository provides the implementation for our paper *ArmSSL: Adversarial Robust Black-Box Watermarking for Self-Supervised Learning Pre-trained Encoders*. We train a SimCLR encoder with a ResNet-18 backbone on CIFAR-10, embed a watermark, and verify ownership through either encoder representations (EaaS) or downstream class probabilities (MLaaS).
 
 ## Before you start
 
