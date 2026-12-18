@@ -38,7 +38,6 @@ python3 train_simclr_clean.py
 | Clean encoder | `./results_clean/simclr_best_clean_encoder.pth` |
 | Training log | `./results_clean/train_simclr_clean.txt` |
 
-
 ## 3. Embed the ArmSSL watermark
 
 ```bash
@@ -74,9 +73,6 @@ python3 downstream_finetune.py
 
 [downstream_finetune.py](downstream_finetune.py) runs all four tasks sequentially. Each task starts from the same ArmSSL encoder from Step 3 and trains a separate [classifier](SimCLR/model_downstream.py). Checkpoints and per-dataset logs are saved in `./results_armssl/armssl_downstream/`.
 
-```bash
-python3 downstream_finetune.py
-```
 
 ### 4.3 MLaaS — verify the downstream classifiers
 
